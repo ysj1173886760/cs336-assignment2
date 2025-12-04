@@ -184,6 +184,7 @@ class BasicsTransformerLM(nn.Module):
         num_heads: int,
         d_ff: int,
         rope_theta: float,
+        **kwargs
     ):
         # Store the model configuration for serialization / deserialization
         self.config = {
